@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Social WiFi</title><meta name="description" content="Privacy Policy for the Social WiFi Android app (com.SocialWifi.app).">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><script>if(location.search.indexOf("inapp")>=0||location.protocol==="file:")document.body.className="inapp"</script>
+<header><img src="logo.png" alt=""><a class="brand" href="index.html">Social WiFi</a></header><nav><a href="index.html">About</a><a href="privacy.html" class=on>Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="child-safety.html">Child Safety</a><a href="delete-data.html">Delete your data</a><a href="contact.html">Contact</a></nav>
+<main><h1>Privacy Policy</h1><p class="date">Last updated: 22 December 2026</p>
+<p>This policy explains what the Social WiFi Android app ("Social WiFi", "the app", "we") does with information. Social WiFi is built so that <strong>we never receive your data</strong>: the app has no servers, no accounts, no advertising and no analytics.</p>
+<h2>1. Information we collect</h2><p><strong>We do not collect, store or receive any personal information on our own systems.</strong> We operate no backend, so nothing you do in the app reaches us.</p>
+<h2>2. Information stored on your phone</h2><table><tr><th>Data</th><th>Why</th><th>How long</th></tr>
+<tr><td>Nickname you choose</td><td>Shown to people you connect with</td><td>Until you change it or uninstall</td></tr>
+<tr><td>Network name and settings</td><td>Your Discover Mode preferences</td><td>Until you change them or uninstall</td></tr>
+<tr><td>Random identity key (Ed25519), encrypted with Android Keystore</td><td>Lets the other phone verify it is talking to the same person (safety code)</td><td>Until you reset it in the app or uninstall</td></tr>
+<tr><td>Block list (identity fingerprint and nickname)</td><td>Silently refuses people you blocked</td><td>Until you unblock or uninstall</td></tr>
+<tr><td>Messages, photos, voice notes in a session</td><td>To show the conversation</td><td>Deleted when the session ends, expires (default 30 minutes of inactivity, maximum 24 hours) or the app restarts</td></tr></table>
+<p>App data is excluded from Android cloud backups.</p>
+<h2>3. Information shared with people near you</h2><p>When you turn on Discover Mode or connect to someone, the app shares with nearby phones: your nickname, your network name, your public identity fingerprint and, if you choose, your network's Wi-Fi password (for example in the network name). After <strong>you accept</strong> a request, the content you send (text, photos, voice messages, call audio) goes directly to that person's phone, encrypted with X25519/Ed25519 key exchange and AES-GCM. Photos are re-encoded before sending, which removes location (EXIF) data.</p>
+<p>The person you talk to can see, save, screenshot or forward what you send. Only share what you are comfortable sharing.</p>
+<h2>4. Local welcome page and app sharing</h2><p>While Discover Mode is on, your phone serves a small welcome page on its own local network (for example http://192.168.49.1:8080). It lets guests download the Social WiFi app directly from your phone. You can also send the app with Android's share sheet (for example Quick Share). This all stays on the local network, nothing goes over the internet.</p>
+<h2>5. Permissions</h2><ul>
+<li><strong>Nearby Wi-Fi devices</strong> (Android 13+) or <strong>Location</strong> (Android 10–12): Android needs these to create and find Wi-Fi Direct networks. <strong>We never read or store your location.</strong></li>
+<li><strong>Wi-Fi and network state</strong>: to create, join and use the local network.</li>
+<li><strong>Microphone</strong>: only for voice calls and voice messages you start.</li>
+<li><strong>Camera</strong>: only to scan QR codes. Images aren't stored.</li>
+<li><strong>Notifications</strong>: to tell you about requests, messages and calls.</li>
+<li><strong>Foreground service</strong>: to keep Discover Mode and calls running while the app is closed.</li></ul>
+<h2>6. Third parties</h2><p>Social WiFi contains no third-party advertising, analytics or tracking software. If you install the app from Google Play, Google may process data under its own policies (for example crash reports you opt into in Android settings).</p>
+<h2>7. Children</h2><p>Social WiFi is not directed at children under 13, and the Terms require users to be at least 13 (or older where local law requires). See our <a href="child-safety.html">Child Safety Standards</a>.</p>
+<h2>8. Your choices and rights</h2><p>Because all data stays on your device, you control it fully. You can end any conversation (which deletes it), block people, reset your identity, wipe all data in Privacy settings, or uninstall the app. See <a href="delete-data.html">Delete your data</a>. Since we hold no data about you, we have nothing to access, correct or delete on our side, but you can contact us with any question.</p>
+<h2>9. Security</h2><p>Connections use authenticated end-to-end encryption with replay and tamper protection. No system is perfectly secure. Compare the safety code on both phones to confirm who you are talking to.</p>
+<h2>10. Changes</h2><p>We will post any changes on this page and update the date above.</p>
+<h2>11. Contact</h2><p><a href="mailto:jointactionstudios@gmail.com">jointactionstudios@gmail.com</a></p></main><footer>© 2026 Social WiFi · <a href="mailto:jointactionstudios@gmail.com">jointactionstudios@gmail.com</a></footer></body></html>
